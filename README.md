@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TaskTracker API
 
 ## Project Description
@@ -19,3 +20,6 @@ It allows users to create, list and complete tasks.
 
 ```bash
 make install
+=======
+# tasktracker-api
+>>>>>>> dacc6cc3f5e158ced420d1573ca11383fb875c85
